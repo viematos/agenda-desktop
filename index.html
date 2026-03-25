@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de Privacidade - Agenda Desktop</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #f9fafb;
+    color: #1f2937;
+    line-height: 1.7;
+  }
+  header {
+    background: #4f46e5;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+  }
+  header h1 { font-size: 28px; margin-bottom: 8px; }
+  header p { opacity: 0.85; font-size: 15px; }
+  main {
+    max-width: 760px;
+    margin: 40px auto;
+    padding: 0 20px 60px;
+  }
+  .card {
+    background: white;
+    border-radius: 12px;
+    padding: 32px;
+    margin-bottom: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    border: 1px solid #e5e7eb;
+  }
+  h2 {
+    font-size: 18px;
+    color: #4f46e5;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  h2 .icon { font-size: 22px; }
+  p { color: #374151; margin-bottom: 12px; font-size: 15px; }
+  ul { padding-left: 20px; margin-bottom: 12px; }
+  ul li { color: #374151; font-size: 15px; margin-bottom: 6px; }
+  .highlight {
+    background: #eff6ff;
+    border-left: 4px solid #4f46e5;
+    padding: 14px 18px;
+    border-radius: 0 8px 8px 0;
+    margin: 16px 0;
+    font-size: 15px;
+    color: #1e40af;
+  }
+  .badge {
+    display: inline-block;
+    background: #dcfce7;
+    color: #166534;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 20px;
+    margin-left: 8px;
+    vertical-align: middle;
+  }
+  .updated {
+    text-align: center;
+    color: #9ca3af;
+    font-size: 13px;
+    margin-top: 40px;
+  }
+  footer {
+    text-align: center;
+    padding: 24px;
+    background: #f3f4f6;
+    color: #6b7280;
+    font-size: 13px;
+    border-top: 1px solid #e5e7eb;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>📅 Agenda Desktop</h1>
+  <p>Política de Privacidade</p>
+</header>
+
+<main>
+
+  <div class="card">
+    <h2><span class="icon">📋</span> Visão Geral</h2>
+    <p>
+      O <strong>Agenda Desktop</strong> é um aplicativo de gerenciamento de compromissos que roda
+      localmente no seu computador com Windows. Esta política explica como o app coleta,
+      usa e protege suas informações.
+    </p>
+    <div class="highlight">
+      Seus dados ficam armazenados exclusivamente no seu próprio computador.
+      O Agenda Desktop <strong>não possui servidores próprios</strong> e
+      <strong>não envia suas informações para terceiros</strong>.
+    </div>
+  </div>
+
+  <div class="card">
+    <h2><span class="icon">💾</span> Dados Armazenados Localmente</h2>
+    <p>O app salva os seguintes dados no seu computador, na pasta:</p>
+    <p><code>%APPDATA%\agenda-desktop\</code></p>
+    <ul>
+      <li><strong>compromissos.json</strong> — seus compromissos e eventos</li>
+      <li><strong>config.json</strong> — preferências do app (tema, horários, configurações)</li>
+      <li><strong>google_auth.json</strong> — token de acesso ao Google Calendar (se conectado)</li>
+      <li><strong>outlook_auth.json</strong> — token de acesso ao Outlook Calendar (se conectado)</li>
+    </ul>
+    <p>
+      Esses arquivos ficam apenas no seu dispositivo. Você pode excluí-los a qualquer momento
+      desinstalando o app ou deletando a pasta manualmente.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2><span class="icon">📆</span> Integração com Google Calendar <span class="badge">Opcional</span></h2>
+    <p>
+      Se você optar por conectar o Google Calendar, o app solicita permissão de acesso
+      à sua agenda através do protocolo OAuth 2.0 do Google.
+    </p>
+    <p><strong>O que o app faz com seu Google Calendar:</strong></p>
+    <ul>
+      <li>Lê eventos do seu calendário para exibir no app</li>
+      <li>Cria e atualiza eventos quando você adiciona compromissos</li>
+      <li>Remove eventos quando você os deleta no app</li>
+    </ul>
+    <p><strong>O que o app NÃO faz:</strong></p>
+    <ul>
+      <li>Não compartilha seus dados com terceiros</li>
+      <li>Não armazena seus eventos em servidores externos</li>
+      <li>Não acessa outros dados da sua conta Google além do calendário</li>
+    </ul>
+    <div class="highlight">
+      O token de acesso é armazenado localmente e usado apenas para comunicação
+      direta entre o app e a API do Google, sem intermediários.
+    </div>
+    <p>
+      Você pode revogar o acesso a qualquer momento em:
+      <strong>myaccount.google.com/permissions</strong>
+    </p>
+  </div>
+
+  <div class="card">
+    <h2><span class="icon">📧</span> Integração com Outlook Calendar <span class="badge">Opcional</span></h2>
+    <p>
+      Se você optar por conectar o Microsoft Outlook Calendar, o app solicita permissão
+      através do protocolo OAuth 2.0 da Microsoft (Microsoft Graph API).
+    </p>
+    <p><strong>O que o app faz com seu Outlook Calendar:</strong></p>
+    <ul>
+      <li>Lê eventos do seu calendário para exibir no app</li>
+      <li>Cria e atualiza eventos quando você adiciona compromissos</li>
+      <li>Remove eventos quando você os deleta no app</li>
+    </ul>
+    <p><strong>O que o app NÃO faz:</strong></p>
+    <ul>
+      <li>Não compartilha seus dados com terceiros</li>
+      <li>Não acessa e-mails, contatos ou outros dados da conta Microsoft</li>
+      <li>Não armazena seus eventos em servidores externos</li>
+    </ul>
+    <p>
+      Você pode revogar o acesso a qualquer momento em:
+      <strong>myaccount.microsoft.com/permissions</strong>
+    </p>
+  </div>
+
+  <div class="card">
+    <h2><span class="icon">🔔</span> Notificações</h2>
+    <p>
+      O app utiliza o sistema de notificações nativo do Windows para avisar sobre
+      compromissos próximos. Essas notificações são geradas localmente e não envolvem
+      nenhum serviço externo de push notification.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2><span class="icon">🌐</span> Comunicações de Rede</h2>
+    <p>O app se comunica com a internet apenas nos seguintes casos:</p>
+    <ul>
+      <li>
+        <strong>Google Calendar API</strong> (<code>www.googleapis.com</code>) —
+        somente se você conectar sua conta Google
+      </li>
+      <li>
+        <strong>Microsoft Graph API</strong> (<code>graph.microsoft.com</code>) —
+        somente se você conectar sua conta Microsoft
+      </li>
+      <li>
+        <strong>OAuth do Google</strong> (<code>oauth2.googleapis.com</code>) —
+        para autenticação e renovação de tokens
+      </li>
+      <li>
+        <strong>OAuth da Microsoft</strong> (<code>login.microsoftonline.com</code>) —
+        para autenticação e renovação de tokens
+      </li>
+    </ul>
+    <p>
+      Não há comunicação com nenhum outro servidor além dos listados acima.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2><span class="icon">🗑️</span> Exclusão de Dados</h2>
+    <p>Para remover todos os seus dados do app:</p>
+    <ul>
+      <li>Desinstale o app pelo Painel de Controle do Windows, ou</li>
+      <li>Delete manualmente a pasta <code>%APPDATA%\agenda-desktop</code></li>
+    </ul>
+    <p>
+      Para revogar o acesso ao Google Calendar, acesse
+      <strong>myaccount.google.com/permissions</strong> e remova o "Agenda Desktop".
+    </p>
+    <p>
+      Para revogar o acesso ao Outlook, acesse
+      <strong>myaccount.microsoft.com/permissions</strong> e remova o app.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2><span class="icon">✉️</span> Contato</h2>
+    <p>
+      Se tiver dúvidas sobre esta política de privacidade ou sobre o uso dos seus dados,
+      entre em contato através do email do desenvolvedor do app.
+    </p>
+  </div>
+
+  <p class="updated">Última atualização: março de 2026</p>
+
+</main>
+
+<footer>
+  Agenda Desktop &copy; 2026 — Todos os dados ficam no seu computador.
+</footer>
+
+</body>
+</html>
